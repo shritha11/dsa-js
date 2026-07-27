@@ -16,4 +16,4 @@ console.log(charFrequency("Apple"));
 //HASHMAPS is used here { obj }
 //No. of characters repeated 
 
-//shorter way of writing the same logic iss- freq[ch] = (freq[ch] || 0) + 1;
+//shorter way of writing the same logic iss- freq[ch] = (freq[ch] || 0) + 1; 
